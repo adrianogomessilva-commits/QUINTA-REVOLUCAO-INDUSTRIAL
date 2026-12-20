@@ -32,15 +32,17 @@ O projeto educativo continua independente e preserva seu próprio repositório, 
 
 ## 3. O que já existe
 
-A plataforma educativa PRATA-2026-007 possui versão 1.1 com:
+A plataforma educativa PRATA-2026-007 possui versão 1.2 com:
 - fundamentos introdutórios de matéria e física quântica;
 - relações de energia do fóton e de de Broglie;
 - princípio da incerteza e equação de Schrödinger;
 - modelo simplificado de níveis do hidrogênio;
 - quatro calculadoras locais: energia de fóton, comprimento de onda de de Broglie, transição de nível do hidrogênio e limite inferior para a incerteza de momento;
-- módulo matemático separado e seis testes unitários.
+- simulador de um qubit puro com portas ideais H, X, Y, Z, S e T;
+- experimentos guiados H→H, H→Z→H e H→T→H, medição individual e simulação de 1.000 amostras;
+- módulos matemáticos separados e testes automatizados das fórmulas e do simulador.
 
-A execução local dos seis testes passou durante a preparação desta versão. A validação contínua no GitHub e o novo deployment precisam ser conferidos separadamente.
+O GitHub Actions confirmou com sucesso a sintaxe, os testes matemáticos, os testes de normalização, portas, interferência, medições e a validação estrutural.
 
 ## 4. Sequência de desenvolvimento proposta
 
@@ -53,12 +55,14 @@ A execução local dos seis testes passou durante a preparação desta versão. 
 **Critério de avanço:** fórmulas, unidades, exemplos e referências revisados.
 
 ### Fase 2 — Simulações quânticas básicas
-- Construir uma visualização didática de sistemas de dois níveis.
-- Mostrar amplitudes, probabilidades de medição e efeito de portas simples.
-- Tornar o estado inicial, a operação aplicada e a medição visíveis.
-- Testar casos conhecidos e comparar resultados com cálculos independentes.
+- [x] Criar um simulador didático de um qubit puro.
+- [x] Mostrar amplitudes, probabilidades e o efeito das portas H, X, Y, Z, S e T.
+- [x] Demonstrar interferência com sequências de portas e realizar medições simuladas.
+- [x] Cobrir operações principais com testes automatizados reproduzíveis.
+- [ ] Comparar os resultados com uma segunda implementação independente.
+- [ ] Acrescentar visualização da esfera de Bloch e explicar convenções de fase.
 
-**Critério de avanço:** simulação reproduzível, com testes e explicação das hipóteses.
+**Critério de avanço:** comparação independente documentada, visualização testada e limites matemáticos explicados.
 
 ### Fase 3 — Modelos de escala atômica
 - Desenvolver visualizações dos níveis de energia do hidrogênio.
