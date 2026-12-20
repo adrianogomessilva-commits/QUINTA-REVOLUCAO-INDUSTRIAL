@@ -2,7 +2,7 @@
 
 **Programa relacionado:** GENIALIDADE — Quinta Revolução Industrial  
 **Projeto educativo de origem:** Revolução Atômica e Quântica (GENIALIDADE-PRATA, PRATA-2026-007)  
-**Estado:** trilha de pesquisa e educação em desenvolvimento; simuladores em software com 49 testes automatizados aprovados e comparação do modelo do hidrogênio com cinco linhas NIST; sem laboratório físico ou integração industrial.
+**Estado:** trilha de pesquisa e educação em desenvolvimento; simuladores em software com 55 testes automatizados aprovados e comparação do modelo do hidrogênio com dez linhas NIST (Lyman e Balmer); sem laboratório físico ou integração industrial.
 
 ## 1. Propósito
 
@@ -42,9 +42,9 @@ A plataforma educativa PRATA-2026-007 possui versão 1.4 com:
 - experimentos guiados H→H, H→Z→H e H→T→H, medição individual e simulação de 1.000 amostras;
 - esfera de Bloch com coordenadas dinâmicas e testes de orientação do vetor;
 - simulador de dois qubits com portas locais, CNOT nas duas direções, preparação do estado de Bell Φ+, medição conjunta e frequências de amostras;
-- módulos matemáticos separados e testes automatizados das fórmulas, dos simuladores, das matrizes de referência, invariantes e comparação do modelo do hidrogênio com cinco linhas da série de Lyman do NIST.
+- módulos matemáticos separados e testes automatizados das fórmulas, dos simuladores, das matrizes de referência, invariantes e comparação do modelo do hidrogênio com dez linhas NIST nas séries de Lyman e Balmer.
 
-A validação mais recente do GitHub Actions é o run 50648030769, no commit 6f51c0a7d8b871a26f6ee79915e4194d014a6754: 49 testes automatizados aprovados, zero falhas, além das verificações de sintaxe e validação estrutural. O Cloudflare Pages confirmou deployment de produção bf5de34d-31c0-4926-9d75-fb0fc12eef84. A página educativa está publicada em https://genialidade-prata.pages.dev/projetos/revolucao-atomica-e-quantica/. A nova comparação confronta o modelo não relativístico simplificado do hidrogênio com cinco comprimentos de onda da série de Lyman tabulados pelo NIST, com tolerância definida em 0,02 Å. Esses resultados verificam o software frente aos dados e testes delimitados; não validam hardware ou experimento físico.
+A validação mais recente do GitHub Actions é o run 50649229785, no commit 679a10290bb9fac5c89412bd649ed54db4881fdd: 55 testes automatizados aprovados, zero falhas, além das verificações de sintaxe e validação estrutural. A comparação agora cobre cinco linhas Lyman no vácuo e cinco linhas Balmer após conversão para ar padrão pela fórmula de Peck–Reeder usada pelo NIST ASD; cada linha tem tolerância automatizada de 0,02 Å. O cache da PWA foi atualizado para v19. A publicação da versão com Balmer depende da confirmação do deployment Cloudflare correspondente. Esses resultados verificam o software frente aos dados e testes delimitados; não validam hardware ou experimento físico.
 
 ## 4. Sequência de desenvolvimento proposta
 
@@ -73,6 +73,7 @@ A validação mais recente do GitHub Actions é o run 50648030769, no commit 6f5
 ### Fase 3 — Modelos de escala atômica
 - Desenvolver visualizações dos níveis de energia do hidrogênio.
 - [x] Comparar o modelo não relativístico simplificado com cinco comprimentos de onda da série de Lyman tabulados pelo NIST (2→1 até 6→1), com tolerância automatizada de 0,02 Å; o NIST identifica os valores abaixo de 2000 Å como comprimentos de onda no vácuo.
+- [x] Ampliar a comparação para cinco linhas Balmer (3→2 até 7→2); converter as previsões do modelo do vácuo para ar padrão com a fórmula de Peck–Reeder usada pelo NIST ASD, sem misturar meios.
 - Ampliar a comparação para outras séries, níveis e efeitos que o modelo didático ainda não representa.
 - Estudar, depois, potenciais unidimensionais e estados ligados em exemplos controlados.
 - Registrar método numérico, condições de contorno e limitações.
@@ -110,6 +111,8 @@ A validação mais recente do GitHub Actions é o run 50648030769, no commit 6f5
 - NIST — Quantum Information Science: https://www.nist.gov/quantum-information-science
 - NIST — Quantum Science: https://www.nist.gov/quantum-science
 - NIST — Atomic Spectra Database: https://www.nist.gov/pml/atomic-spectra-database
+- NIST ASD — conversão entre comprimentos de onda no ar e no vácuo: https://physics.nist.gov/PhysRefData/ASD/Html/lineshelp.html
+- Peck e Reeder (1972), *Dispersion of Air*: https://doi.org/10.1364/JOSA.62.000958
 - NIST — Atomic Spectroscopy Compendium, seção 19 (série de Lyman e nota sobre comprimento de onda no vácuo): https://www.nist.gov/pml/atomic-spectroscopy-compendium-basic-ideas-notation-data-and-formulas/atomic-spectroscopy-atomic
 - NIST — Atomic Scale Characterization and Manipulation Laboratory: https://www.nist.gov/pml/nanoscale-device-characterization-division/quantum-nanoelectronics-group/atomic-scale
 - NIST — Fundamental Physical Constants: https://physics.nist.gov/cuu/Constants/index.html
