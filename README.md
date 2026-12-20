@@ -3,7 +3,7 @@
 **Programa:** pesquisa, desenvolvimento e participação tecnológica  
 **Responsável pelo projeto:** Adriano Gomes da Silva  
 **Ecossistema:** GENIALIDADE / GENIALIDADESYSTEM  
-**Estado:** estrutura inicial publicada; primeiro problema/piloto ainda não definido.
+**Estado:** estrutura inicial publicada; primeiro problema/piloto ainda não definido. A trilha quântica vinculada ao projeto educativo já possui validação automatizada ampliada, sem alegação de experimento físico.
 
 ## Visão
 
@@ -43,7 +43,7 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - [Governança](docs/GOVERNANCA.md)
 - [Mapa de integração](docs/MAPA_DE_INTEGRACAO.md)
 - [Roteiro](docs/ROADMAP.md)
-- [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md)
+- [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md) — inclui os resultados dos 43 testes automatizados da versão educativa 1.4.
 - [Especificação didática do simulador de um qubit](docs/SIMULADOR_DIDATICO_DE_UM_QUBIT.md)
 - [Especificação didática do simulador de dois qubits e estado de Bell](docs/SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md)
 - [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)

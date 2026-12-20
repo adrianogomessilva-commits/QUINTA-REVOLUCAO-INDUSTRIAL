@@ -2,7 +2,7 @@
 
 **Programa relacionado:** GENIALIDADE — Quinta Revolução Industrial  
 **Projeto educativo de origem:** Revolução Atômica e Quântica (GENIALIDADE-PRATA, PRATA-2026-007)  
-**Estado:** trilha de pesquisa e educação em desenvolvimento; sem laboratório físico ou integração industrial.
+**Estado:** trilha de pesquisa e educação em desenvolvimento; simuladores em software com 43 testes automatizados aprovados; sem laboratório físico ou integração industrial.
 
 ## 1. Propósito
 
@@ -44,7 +44,7 @@ A plataforma educativa PRATA-2026-007 possui versão 1.4 com:
 - simulador de dois qubits com portas locais, CNOT nas duas direções, preparação do estado de Bell Φ+, medição conjunta e frequências de amostras;
 - módulos matemáticos separados e testes automatizados das fórmulas, do simulador de um qubit, da esfera de Bloch e do simulador de dois qubits.
 
-O GitHub Actions run 50644224867 concluiu com sucesso no commit 77135d78bd5331844f607870d5b5c032ce2d78d8; 33 testes automatizados passaram, além das verificações de sintaxe e validação estrutural. O Cloudflare Pages confirmou deployment de produção a968ca68-af81-4770-a1e9-6ec8f6e5b003. Esses resultados validam o software dentro dos testes escritos, não um hardware ou experimento físico.
+A validação mais recente do GitHub Actions é o run 50646817805, no commit a4ea94b816a626b77375731bc5949c925ff8a31b: 43 testes automatizados aprovados, zero falhas, além das verificações de sintaxe e validação estrutural. O Cloudflare Pages confirmou deployment de produção e389489b-0c4a-4e5b-b91e-331b42f3cac7. A página educativa está publicada em https://genialidade-prata.pages.dev/projetos/revolucao-atomica-e-quantica/. Esses resultados validam o software frente às referências e invariantes programados, não um hardware ou experimento físico.
 
 ## 4. Sequência de desenvolvimento proposta
 
@@ -61,13 +61,14 @@ O GitHub Actions run 50644224867 concluiu com sucesso no commit 77135d78bd533184
 - [x] Mostrar amplitudes, probabilidades e o efeito das portas H, X, Y, Z, S e T.
 - [x] Demonstrar interferência com sequências de portas e realizar medições simuladas.
 - [x] Cobrir operações principais com testes automatizados reproduzíveis.
-- [x] Comparar as portas de um e dois qubits com uma referência matricial independente: matrizes 2×2, produtos de Kronecker e matrizes 4×4 de CNOT nas duas direções. GitHub Actions run 50646000305: 37 testes passaram.
+- [x] Comparar as portas de um e dois qubits com uma referência matricial independente: matrizes 2×2, produtos de Kronecker e matrizes 4×4 de CNOT nas duas direções.
+- [x] Testar invariância sob fase global, reversibilidade das portas H/X/Y/Z/S/T, tabela verdade da CNOT nas duas direções e fronteiras exatas das medições. GitHub Actions run 50646817805: 43 testes aprovados, zero falhas.
 - [x] Acrescentar visualização da esfera de Bloch e explicar a fase global e as coordenadas do estado puro.
 - [x] Desenvolver um simulador separado de dois qubits e preparar o estado de Bell Φ+ com Hadamard e CNOT.
 - [x] Testar CNOT nas duas direções, medição conjunta, projeção de estado e frequências de amostras.
-- [ ] Comparar os simuladores com uma biblioteca quântica independente e estudar estados mistos. Esta etapa é distinta da referência matricial já validada.
+- [ ] Comparar os simuladores com uma biblioteca quântica independente e estudar estados mistos. Esta etapa é distinta da referência matricial e das invariantes matemáticas já validadas.
 
-**Critério de avanço:** comparação independente documentada, visualização testada e limites matemáticos explicados.
+**Critério de avanço:** comparação matricial e invariantes matemáticas automatizadas aprovadas; comparação com biblioteca externa, visualização manual e limites científicos revisados separadamente.
 
 ### Fase 3 — Modelos de escala atômica
 - Desenvolver visualizações dos níveis de energia do hidrogênio.
