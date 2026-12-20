@@ -75,7 +75,18 @@ node --test tests/two-qubit-simulator.test.mjs
 
 **Verificação da implementação v1.4:** GitHub Actions run 50644224867, commit 77135d78bd5331844f607870d5b5c032ce2d78d8, conclusão success; 33 testes totais da plataforma passaram. Cloudflare Pages deployment a968ca68-af81-4770-a1e9-6ec8f6e5b003 concluiu a etapa de deploy com success. Esses registros confirmam testes automatizados e publicação do software, não validam equipamento físico nem um resultado experimental.
 
-## 7. Limites atuais
+## 7. Comparação matricial independente
+
+Foi acrescentada ao repositório GENIALIDADE-PRATA a suíte `tests/quantum-reference-validation.test.mjs`. Ela compara os resultados dos simuladores com uma implementação matemática separada, baseada em matrizes explícitas:
+
+- matrizes 2×2 para H, X, Y, Z, S e T no simulador de um qubit;
+- produtos de Kronecker para aplicar cada porta localmente ao primeiro ou ao segundo qubit;
+- matrizes 4×4 independentes para CNOT nas duas direções;
+- vários vetores de entrada com amplitudes complexas e comparação numérica com tolerância explícita.
+
+O GitHub Actions run `50646000305`, commit `78636f407d0ac0e7930f14d0e89f2b517ebfb1a6`, concluiu com sucesso: 37 testes passaram e nenhum falhou. Esta é uma comparação matemática independente por matrizes, não uma comparação com uma biblioteca quântica externa nem uma validação experimental.
+
+## 8. Limites atuais
 
 O modelo é limitado a dois qubits puros e portas ideais. Não implementa:
 - mais de dois qubits;
@@ -88,9 +99,9 @@ O modelo é limitado a dois qubits puros e portas ideais. Não implementa:
 
 O protótipo é um simulador matemático educativo. Não é computador quântico, laboratório ou demonstração física.
 
-## 8. Próximos passos
+## 9. Próximos passos
 
-1. Comparar operações e estados com uma implementação independente.
+1. Comparar a implementação com uma biblioteca quântica independente e documentar eventuais diferenças.
 2. Adicionar outros estados de Bell e exercícios guiados.
 3. Desenvolver testes de separabilidade e medidas em bases alternativas.
 4. Estudar estados mistos e ruído somente após documentar o modelo puro.
