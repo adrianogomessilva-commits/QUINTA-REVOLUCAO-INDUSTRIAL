@@ -98,3 +98,7 @@ O protótipo é um simulador matemático educativo. Não é computador quântico
 
 **Responsável pelo projeto:** Adriano Gomes da Silva.  
 **Apoio de organização e desenvolvimento:** ChatGPT (GPT-6), sob orientação humana.
+
+## Finalidade civil e pacífica
+
+Este simulador é um recurso matemático e educativo para compreender estados de dois qubits, portas ideais, CNOT, correlações e medição. Seu uso é exclusivamente civil, científico e educativo. Não desenvolver, adaptar, integrar ou validar aplicações militares ou bélicas. Consulte a [Política de uso civil e pacífico](POLITICA_DE_USO_CIVIL_E_PACIFICO.md).
