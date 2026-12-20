@@ -2,7 +2,7 @@
 
 **Projeto de origem:** Revolução Atômica e Quântica — PRATA-2026-007  
 **Programa relacionado:** GENIALIDADE — Quinta Revolução Industrial  
-**Estado:** protótipo educativo em software; não representa hardware quântico.
+**Estado:** protótipo educativo em software com visualização da esfera de Bloch; não representa hardware quântico.
 
 ## 1. Objetivo
 
@@ -79,7 +79,19 @@ Comando:
 node --test tests/qubit-simulator.test.mjs
 ```
 
-## 7. Limites atuais
+## 7. Visualização da esfera de Bloch
+
+O vetor de Bloch é calculado pelas amplitudes normalizadas:
+
+- `x = 2 Re(conj(α) β)`
+- `y = 2 Im(conj(α) β)`
+- `z = |α|² − |β|²`
+
+Para estados puros de um qubit, o vetor tem norma unitária, salvo pequenos erros de arredondamento numérico. A página usa uma projeção visual em duas dimensões para representar a orientação; não é uma vista tridimensional interativa nem uma imagem física.
+
+A fase global não altera o vetor de Bloch. A fase relativa altera sua orientação e pode mudar probabilidades após outras portas, como demonstrado por H→T→H.
+
+## 8. Limites atuais
 
 O protótipo é limitado a um qubit puro e portas ideais. Não implementa:
 - sistemas de dois ou mais qubits;
@@ -91,10 +103,10 @@ O protótipo é limitado a um qubit puro e portas ideais. Não implementa:
 
 Não chamar esta ferramenta de computador quântico físico, simulador de laboratório ou demonstração experimental.
 
-## 8. Próximos passos técnicos
+## 9. Próximos passos técnicos
 
 1. Comparar a implementação com uma segunda implementação independente e casos de referência.
-2. Incluir uma visualização da esfera de Bloch, explicitando a convenção de fase.
+2. Comparar a esfera de Bloch com uma implementação de referência e testar casos adicionais.
 3. Desenvolver, separadamente, um modelo de dois qubits e testar estados separáveis e emaranhados.
 4. Só então avaliar simulação de ruído e comparação com hardware ou plataformas de pesquisa disponíveis.
 5. Documentar custo computacional e limites antes de expandir o número de qubits.
