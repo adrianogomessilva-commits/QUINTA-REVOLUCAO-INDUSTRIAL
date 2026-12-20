@@ -32,7 +32,7 @@ O projeto educativo continua independente e preserva seu próprio repositório, 
 
 ## 3. O que já existe
 
-A plataforma educativa PRATA-2026-007 possui versão 1.2 com:
+A plataforma educativa PRATA-2026-007 possui versão 1.3 com:
 - fundamentos introdutórios de matéria e física quântica;
 - relações de energia do fóton e de de Broglie;
 - princípio da incerteza e equação de Schrödinger;
@@ -40,7 +40,8 @@ A plataforma educativa PRATA-2026-007 possui versão 1.2 com:
 - quatro calculadoras locais: energia de fóton, comprimento de onda de de Broglie, transição de nível do hidrogênio e limite inferior para a incerteza de momento;
 - simulador de um qubit puro com portas ideais H, X, Y, Z, S e T;
 - experimentos guiados H→H, H→Z→H e H→T→H, medição individual e simulação de 1.000 amostras;
-- módulos matemáticos separados e testes automatizados das fórmulas e do simulador.
+- esfera de Bloch com coordenadas dinâmicas e testes de orientação do vetor;
+- módulos matemáticos separados e testes automatizados das fórmulas, do simulador e da representação geométrica.
 
 O GitHub Actions confirmou com sucesso a sintaxe, os testes matemáticos, os testes de normalização, portas, interferência, medições e a validação estrutural.
 
@@ -60,7 +61,8 @@ O GitHub Actions confirmou com sucesso a sintaxe, os testes matemáticos, os tes
 - [x] Demonstrar interferência com sequências de portas e realizar medições simuladas.
 - [x] Cobrir operações principais com testes automatizados reproduzíveis.
 - [ ] Comparar os resultados com uma segunda implementação independente.
-- [ ] Acrescentar visualização da esfera de Bloch e explicar convenções de fase.
+- [x] Acrescentar visualização da esfera de Bloch e explicar a fase global e as coordenadas do estado puro.
+- [ ] Comparar a implementação com uma segunda biblioteca independente.
 
 **Critério de avanço:** comparação independente documentada, visualização testada e limites matemáticos explicados.
 
