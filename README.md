@@ -43,6 +43,7 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - [Governança](docs/GOVERNANCA.md)
 - [Mapa de integração](docs/MAPA_DE_INTEGRACAO.md)
 - [Roteiro](docs/ROADMAP.md)
+- [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md)
 
 ## Relação com GENIALIDADE-PRATA
 
