@@ -44,7 +44,7 @@ A plataforma educativa PRATA-2026-007 possui versão 1.4 com:
 - simulador de dois qubits com portas locais, CNOT nas duas direções, preparação do estado de Bell Φ+, medição conjunta e frequências de amostras;
 - módulos matemáticos separados e testes automatizados das fórmulas, do simulador de um qubit, da esfera de Bloch e do simulador de dois qubits.
 
-O GitHub Actions confirmou com sucesso a sintaxe, os testes matemáticos, os testes de normalização, portas, interferência, medições e a validação estrutural.
+O GitHub Actions run 50644224867 concluiu com sucesso no commit 77135d78bd5331844f607870d5b5c032ce2d78d8; 33 testes automatizados passaram, além das verificações de sintaxe e validação estrutural. O Cloudflare Pages confirmou deployment de produção a968ca68-af81-4770-a1e9-6ec8f6e5b003. Esses resultados validam o software dentro dos testes escritos, não um hardware ou experimento físico.
 
 ## 4. Sequência de desenvolvimento proposta
 
