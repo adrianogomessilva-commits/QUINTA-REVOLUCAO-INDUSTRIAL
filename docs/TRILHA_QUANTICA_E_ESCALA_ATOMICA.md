@@ -2,7 +2,7 @@
 
 **Programa relacionado:** GENIALIDADE — Quinta Revolução Industrial  
 **Projeto educativo de origem:** Revolução Atômica e Quântica (GENIALIDADE-PRATA, PRATA-2026-007)  
-**Estado:** trilha de pesquisa e educação em desenvolvimento; simuladores em software com 43 testes automatizados aprovados; sem laboratório físico ou integração industrial.
+**Estado:** trilha de pesquisa e educação em desenvolvimento; simuladores em software com 49 testes automatizados aprovados e comparação do modelo do hidrogênio com cinco linhas NIST; sem laboratório físico ou integração industrial.
 
 ## 1. Propósito
 
@@ -42,9 +42,9 @@ A plataforma educativa PRATA-2026-007 possui versão 1.4 com:
 - experimentos guiados H→H, H→Z→H e H→T→H, medição individual e simulação de 1.000 amostras;
 - esfera de Bloch com coordenadas dinâmicas e testes de orientação do vetor;
 - simulador de dois qubits com portas locais, CNOT nas duas direções, preparação do estado de Bell Φ+, medição conjunta e frequências de amostras;
-- módulos matemáticos separados e testes automatizados das fórmulas, do simulador de um qubit, da esfera de Bloch e do simulador de dois qubits.
+- módulos matemáticos separados e testes automatizados das fórmulas, dos simuladores, das matrizes de referência, invariantes e comparação do modelo do hidrogênio com cinco linhas da série de Lyman do NIST.
 
-A validação mais recente do GitHub Actions é o run 50646817805, no commit a4ea94b816a626b77375731bc5949c925ff8a31b: 43 testes automatizados aprovados, zero falhas, além das verificações de sintaxe e validação estrutural. O Cloudflare Pages confirmou deployment de produção e389489b-0c4a-4e5b-b91e-331b42f3cac7. A página educativa está publicada em https://genialidade-prata.pages.dev/projetos/revolucao-atomica-e-quantica/. Esses resultados validam o software frente às referências e invariantes programados, não um hardware ou experimento físico.
+A validação mais recente do GitHub Actions é o run 50648030769, no commit 6f51c0a7d8b871a26f6ee79915e4194d014a6754: 49 testes automatizados aprovados, zero falhas, além das verificações de sintaxe e validação estrutural. O Cloudflare Pages confirmou deployment de produção bf5de34d-31c0-4926-9d75-fb0fc12eef84. A página educativa está publicada em https://genialidade-prata.pages.dev/projetos/revolucao-atomica-e-quantica/. A nova comparação confronta o modelo não relativístico simplificado do hidrogênio com cinco comprimentos de onda da série de Lyman tabulados pelo NIST, com tolerância definida em 0,02 Å. Esses resultados verificam o software frente aos dados e testes delimitados; não validam hardware ou experimento físico.
 
 ## 4. Sequência de desenvolvimento proposta
 
@@ -72,11 +72,12 @@ A validação mais recente do GitHub Actions é o run 50646817805, no commit a4e
 
 ### Fase 3 — Modelos de escala atômica
 - Desenvolver visualizações dos níveis de energia do hidrogênio.
-- Comparar aproximações do modelo com dados da NIST Atomic Spectra Database.
+- [x] Comparar o modelo não relativístico simplificado com cinco comprimentos de onda da série de Lyman tabulados pelo NIST (2→1 até 6→1), com tolerância automatizada de 0,02 Å; o NIST identifica os valores abaixo de 2000 Å como comprimentos de onda no vácuo.
+- Ampliar a comparação para outras séries, níveis e efeitos que o modelo didático ainda não representa.
 - Estudar, depois, potenciais unidimensionais e estados ligados em exemplos controlados.
 - Registrar método numérico, condições de contorno e limitações.
 
-**Critério de avanço:** comparação documentada com dados de referência e limites de validade explícitos.
+**Critério de avanço:** primeira comparação Lyman documentada e testada; ampliar a cobertura espectral, explicitar correções físicas ausentes e manter os limites de validade visíveis.
 
 ### Fase 4 — Materiais e aplicações
 - Investigar materiais, nanostruturas e possíveis aplicações de sensores e dispositivos.

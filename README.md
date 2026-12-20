@@ -43,7 +43,7 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - [Governança](docs/GOVERNANCA.md)
 - [Mapa de integração](docs/MAPA_DE_INTEGRACAO.md)
 - [Roteiro](docs/ROADMAP.md)
-- [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md) — inclui os resultados dos 43 testes automatizados da versão educativa 1.4.
+- [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md) — inclui os resultados dos 49 testes automatizados da versão educativa 1.4 e a comparação de cinco linhas da série de Lyman com referências NIST.
 - [Especificação didática do simulador de um qubit](docs/SIMULADOR_DIDATICO_DE_UM_QUBIT.md)
 - [Especificação didática do simulador de dois qubits e estado de Bell](docs/SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md)
 - [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)
