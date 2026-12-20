@@ -34,6 +34,17 @@
 
 **Critério de saída:** protótipo executável em ambiente descrito e testes registrados.
 
+## Fase 3A — Especificação do protocolo multiagente
+
+- Definir envelope de mensagens versionado e identificadores de correlação.
+- Definir identidade individual, catálogo fechado de capacidades e autorização independente dos modelos.
+- Especificar limites de execução, dados classificados, auditoria, cancelamento e falha segura.
+- Definir testes mínimos com fixtures sintéticas e agentes simulados.
+
+**Critério de saída:** contrato revisado, catálogo de capacidades fechado, testes de negação e critérios de aceitação aprovados.
+
+**Documento:** [Protocolo da IA coordenadora e agentes v0.1](ESPECIFICACAO_PROTOCOLO_AGENTES_V0_1.md).
+
 ## Fase 4 — Avaliação
 - Registrar resultados esperados e observados.
 - Avaliar falhas, riscos residuais, desempenho, segurança e acessibilidade.

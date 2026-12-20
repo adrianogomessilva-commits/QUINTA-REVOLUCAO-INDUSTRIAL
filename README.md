@@ -13,6 +13,13 @@ A GENIALIDADE se prepara para participar da evolução industrial e tecnológica
 
 A Quinta Revolução Industrial é o nome desta iniciativa no ecossistema GENIALIDADE. Este documento não declara uma data global de início, não representa uma norma oficial, não presume parceiros ou resultados e não afirma que a iniciativa já tenha capacidade industrial comprovada.
 
+
+## Princípio autoral da GENIALIDADE SYSTEM
+
+> **Do simples ao mágico, do mágico à própria genialidade.**
+
+Frase e conceito criados por **Adriano Gomes da Silva**. A expressão sintetiza uma filosofia de criação: partir de fundamentos simples, explorar a imaginação e transformar ideias em soluções concretas, úteis e responsáveis. A frase é uma referência conceitual da identidade GENIALIDADE SYSTEM — não uma afirmação de capacidade técnica já implantada.
+
 ## Relação com a GENIALIDADESYSTEM
 
 A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contribuição prevista é pesquisar, conceber e desenvolver soluções digitais, sistemas inteligentes, segurança da informação, organização de dados, protótipos e integrações com finalidade definida e verificável.
@@ -40,13 +47,16 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 
 ## Estrutura
 
+- [Conceito autoral da GENIALIDADE SYSTEM](docs/CONCEITO_AUTORAL_GENIALIDADE_SYSTEM.md) — frase, autoria e significado institucional.
 - [Governança](docs/GOVERNANCA.md)
 - [Mapa de integração](docs/MAPA_DE_INTEGRACAO.md)
 - [Roteiro](docs/ROADMAP.md)
 - [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md) — inclui os resultados dos 55 testes automatizados da versão educativa 1.4 e a comparação de dez linhas das séries de Lyman e Balmer com referências NIST, respeitando a diferença entre vácuo e ar padrão.
 - [Especificação didática do simulador de um qubit](docs/SIMULADOR_DIDATICO_DE_UM_QUBIT.md)
 - [Especificação didática do simulador de dois qubits e estado de Bell](docs/SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md)
-- [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)
+- [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)\n- [Plano diretor de escala e infraestrutura própria](docs/PLANO_DIRETOR_ESCALA_E_INFRAESTRUTURA.md)
+- [Arquitetura de IA coordenada, autodefesa e robótica](docs/ARQUITETURA_IA_COORDENADA_AUTODEFESA_E_ROBOTICA.md) — visão proposta para coordenadora, agentes especialistas, laboratório adversário isolado, evolução controlada e segurança física.
+- [Protocolo da IA coordenadora e agentes v0.1](docs/ESPECIFICACAO_PROTOCOLO_AGENTES_V0_1.md) — contratos, identidades, permissões, auditoria, limites de execução e testes de aceitação.
 
 ## Compromisso civil e pacífico
 
