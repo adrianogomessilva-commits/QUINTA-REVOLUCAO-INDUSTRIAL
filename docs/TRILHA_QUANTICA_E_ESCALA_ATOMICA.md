@@ -1,0 +1,110 @@
+# Trilha de pesquisa — Física quântica e escala atômica
+
+**Programa relacionado:** GENIALIDADE — Quinta Revolução Industrial  
+**Projeto educativo de origem:** Revolução Atômica e Quântica (GENIALIDADE-PRATA, PRATA-2026-007)  
+**Estado:** trilha de pesquisa e educação em desenvolvimento; sem laboratório físico ou integração industrial.
+
+## 1. Propósito
+
+Organizar uma trilha científica progressiva que conecte a compreensão da matéria em escala atômica aos fundamentos da física quântica e às tecnologias que usam propriedades quânticas.
+
+O projeto educativo continua independente e preserva seu próprio repositório, catálogo, histórico e critérios de validação. A relação com a Quinta Revolução Industrial é uma contribuição potencial em aprendizagem, divulgação científica e simulação computacional — não uma declaração de capacidade industrial.
+
+## 2. Duas frentes científicas conectadas
+
+### A. Escala atômica e matéria
+
+- Estrutura dos átomos, núcleos, elétrons e isótopos.
+- Níveis de energia, transições e espectros atômicos.
+- Ligações químicas, estruturas cristalinas e propriedades de materiais.
+- Nanomateriais, superfícies e fenômenos em dimensões muito pequenas.
+- Métodos de caracterização: espectroscopia, difração e microscopia de varredura por sonda.
+- Modelagem matemática e simulações de sistemas simples.
+
+### B. Física e tecnologias quânticas
+
+- Estados quânticos, vetores, amplitudes e probabilidades.
+- Superposição, medição, incerteza e emaranhamento.
+- Qubits, portas lógicas, circuitos e modelos de computação quântica.
+- Ruído, decoerência, correção de erros e limites de escalabilidade.
+- Sensores quânticos, metrologia e relógios atômicos.
+- Comunicação quântica, redes e criptografia pós-quântica — temas relacionados, mas tecnicamente distintos.
+
+## 3. O que já existe
+
+A plataforma educativa PRATA-2026-007 possui versão 1.1 com:
+- fundamentos introdutórios de matéria e física quântica;
+- relações de energia do fóton e de de Broglie;
+- princípio da incerteza e equação de Schrödinger;
+- modelo simplificado de níveis do hidrogênio;
+- quatro calculadoras locais: energia de fóton, comprimento de onda de de Broglie, transição de nível do hidrogênio e limite inferior para a incerteza de momento;
+- módulo matemático separado e seis testes unitários.
+
+A execução local dos seis testes passou durante a preparação desta versão. A validação contínua no GitHub e o novo deployment precisam ser conferidos separadamente.
+
+## 4. Sequência de desenvolvimento proposta
+
+### Fase 1 — Base científica e didática
+- Revisar definições, símbolos, unidades e domínio de validade de cada fórmula.
+- Vincular cada módulo a fontes identificáveis.
+- Acrescentar exercícios resolvidos e exemplos que possam ser reproduzidos.
+- Distinguir aproximação didática de dado experimental de referência.
+
+**Critério de avanço:** fórmulas, unidades, exemplos e referências revisados.
+
+### Fase 2 — Simulações quânticas básicas
+- Construir uma visualização didática de sistemas de dois níveis.
+- Mostrar amplitudes, probabilidades de medição e efeito de portas simples.
+- Tornar o estado inicial, a operação aplicada e a medição visíveis.
+- Testar casos conhecidos e comparar resultados com cálculos independentes.
+
+**Critério de avanço:** simulação reproduzível, com testes e explicação das hipóteses.
+
+### Fase 3 — Modelos de escala atômica
+- Desenvolver visualizações dos níveis de energia do hidrogênio.
+- Comparar aproximações do modelo com dados da NIST Atomic Spectra Database.
+- Estudar, depois, potenciais unidimensionais e estados ligados em exemplos controlados.
+- Registrar método numérico, condições de contorno e limitações.
+
+**Critério de avanço:** comparação documentada com dados de referência e limites de validade explícitos.
+
+### Fase 4 — Materiais e aplicações
+- Investigar materiais, nanostruturas e possíveis aplicações de sensores e dispositivos.
+- Fazer revisão de literatura antes de selecionar um problema técnico.
+- Definir dados, requisitos, riscos, critérios de aceitação e necessidade de parceiros laboratoriais.
+
+**Critério de avanço:** problema específico, estudo de viabilidade e plano de avaliação aprovados.
+
+### Fase 5 — Colaboração experimental, quando possível
+- Identificar laboratório ou instituição com infraestrutura adequada.
+- Trabalhar com protocolos, segurança, calibração, instrumentos e supervisão técnica apropriados.
+- Separar resultados de simulação de resultados medidos.
+
+**Critério de avanço:** acordo e responsabilidades formalizados, protocolo aprovado e evidência experimental rastreável.
+
+## 5. Limites e integridade científica
+
+- A plataforma atual é educacional; não observa, manipula ou fabrica estruturas atômicas.
+- Simulação não é experimento físico.
+- Um modelo de hidrogênio simplificado não substitui dados espectroscópicos de alta precisão.
+- Um simulador de qubits em software não é um computador quântico físico.
+- Computação quântica, sensores quânticos, comunicação quântica e criptografia pós-quântica não são sinônimos.
+- Toda afirmação deve indicar fonte, data, unidade, método e limite relevante.
+- Não declarar descoberta, desempenho industrial, parceria, certificação ou resultado experimental sem evidência.
+- O responsável humano aprova escopo, prioridades e publicação.
+
+## 6. Fontes de referência
+
+- NIST — Quantum Information Science: https://www.nist.gov/quantum-information-science
+- NIST — Quantum Science: https://www.nist.gov/quantum-science
+- NIST — Atomic Spectra Database: https://www.nist.gov/pml/atomic-spectra-database
+- NIST — Atomic Scale Characterization and Manipulation Laboratory: https://www.nist.gov/pml/nanoscale-device-characterization-division/quantum-nanoelectronics-group/atomic-scale
+- NIST — Fundamental Physical Constants: https://physics.nist.gov/cuu/Constants/index.html
+- U.S. Department of Energy — Quantum Information Science: https://www.energy.gov/topics/quantum-information-science
+
+## 7. Relação com o programa industrial
+
+A Quinta Revolução Industrial GENIALIDADE é o programa guarda-chuva. Esta trilha poderá contribuir com formação, cultura científica e modelos computacionais, quando as contribuições forem pertinentes e verificadas. Qualquer uso em arquitetura industrial, sensor, material ou equipamento dependerá de uma pergunta técnica definida, revisão independente e critérios de validação próprios.
+
+**Responsável pelo projeto:** Adriano Gomes da Silva.  
+**Apoio de organização e desenvolvimento:** ChatGPT (GPT-6), sob orientação humana.
