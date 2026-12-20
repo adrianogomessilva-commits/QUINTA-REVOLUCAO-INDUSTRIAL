@@ -6,7 +6,7 @@
 
 ## 1. Propósito
 
-Organizar uma trilha científica progressiva que conecte a compreensão da matéria em escala atômica aos fundamentos da física quântica e às tecnologias que usam propriedades quânticas.
+Organizar uma trilha científica progressiva que conecte a compreensão da matéria em escala atômica aos fundamentos da física quântica e às tecnologias que usam propriedades quânticas. A finalidade é exclusivamente científica, educativa e civil, em caráter pacífico, sem desenvolvimento ou adaptação para fins militares ou bélicos.
 
 O projeto educativo continua independente e preserva seu próprio repositório, catálogo, histórico e critérios de validação. A relação com a Quinta Revolução Industrial é uma contribuição potencial em aprendizagem, divulgação científica e simulação computacional — não uma declaração de capacidade industrial.
 
@@ -92,6 +92,7 @@ O GitHub Actions confirmou com sucesso a sintaxe, os testes matemáticos, os tes
 ## 5. Limites e integridade científica
 
 - A plataforma atual é educacional; não observa, manipula ou fabrica estruturas atômicas.
+- O projeto e suas extensões permanecem limitados a usos civis, científicos e educativos; aplicações militares ou bélicas estão fora do escopo.
 - Simulação não é experimento físico.
 - Um modelo de hidrogênio simplificado não substitui dados espectroscópicos de alta precisão.
 - Um simulador de qubits em software não é um computador quântico físico.
@@ -111,7 +112,7 @@ O GitHub Actions confirmou com sucesso a sintaxe, os testes matemáticos, os tes
 
 ## 7. Relação com o programa industrial
 
-A Quinta Revolução Industrial GENIALIDADE é o programa guarda-chuva. Esta trilha poderá contribuir com formação, cultura científica e modelos computacionais, quando as contribuições forem pertinentes e verificadas. Qualquer uso em arquitetura industrial, sensor, material ou equipamento dependerá de uma pergunta técnica definida, revisão independente e critérios de validação próprios.
+A Quinta Revolução Industrial GENIALIDADE é o programa guarda-chuva. Esta trilha poderá contribuir com formação, cultura científica e modelos computacionais para fins civis e pacíficos, quando as contribuições forem pertinentes e verificadas. Aplicações militares ou bélicas não serão desenvolvidas nem apoiadas. Qualquer uso civil em arquitetura industrial, sensor, material ou equipamento dependerá de uma pergunta técnica definida, revisão independente e critérios de validação próprios. Consulte a [Política de uso civil e pacífico](POLITICA_DE_USO_CIVIL_E_PACIFICO.md).
 
 **Responsável pelo projeto:** Adriano Gomes da Silva.  
 **Apoio de organização e desenvolvimento:** ChatGPT (GPT-6), sob orientação humana.
