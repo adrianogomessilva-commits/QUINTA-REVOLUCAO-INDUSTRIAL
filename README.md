@@ -48,6 +48,7 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - [Especificação didática do simulador de dois qubits e estado de Bell](docs/SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md)
 - [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)\n- [Plano diretor de escala e infraestrutura própria](docs/PLANO_DIRETOR_ESCALA_E_INFRAESTRUTURA.md)
 - [Arquitetura de IA coordenada, autodefesa e robótica](docs/ARQUITETURA_IA_COORDENADA_AUTODEFESA_E_ROBOTICA.md) — visão proposta para coordenadora, agentes especialistas, laboratório adversário isolado, evolução controlada e segurança física.
+- [Protocolo da IA coordenadora e agentes v0.1](docs/ESPECIFICACAO_PROTOCOLO_AGENTES_V0_1.md) — contratos, identidades, permissões, auditoria, limites de execução e testes de aceitação.
 
 ## Compromisso civil e pacífico
 
