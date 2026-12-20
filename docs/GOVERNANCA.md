@@ -11,6 +11,9 @@
 ## Separação entre projetos
 Cada repositório conserva seu propósito, autoria declarada, histórico Git, issues e critérios de validação. Uma referência cruzada não significa cópia de código, fusão de históricos, dependência técnica ou integração funcional.
 
+## Escopo civil, pacífico e não militar
+A iniciativa e os projetos relacionados devem manter finalidade científica, educativa e civil. Não desenvolver, adaptar, integrar, otimizar, testar ou validar sistemas, software, materiais ou procedimentos para fins militares ou bélicos. A política aplica-se a propostas, protótipos, parcerias, dados e publicações. Quando a finalidade não estiver clara, suspender a atividade até revisão humana do escopo. Consulte [Política de uso civil e pacífico](POLITICA_DE_USO_CIVIL_E_PACIFICO.md).
+
 ## Estados de maturidade
 1. **Ideia registrada:** intenção descrita e fonte preservada.
 2. **Proposta:** abordagem desenhada, ainda sem implementação.
