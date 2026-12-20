@@ -6,6 +6,7 @@
 - Registrar origem do projeto e relação com a identidade da GENIALIDADESYSTEM.
 - Distinguir este programa da pesquisa Linha/Curva da Infinidade.
 - Manter ficha, mapa e governança no GENIALIDADE-PRATA.
+- Aplicar a política de uso civil, pacífico e não militar em todos os módulos.
 
 **Critério de saída:** objetivo, limites e responsáveis documentados.
 
@@ -21,8 +22,9 @@
 - Identificar necessidade concreta e usuários.
 - Definir resultado observável, indicadores e limitações.
 - Avaliar riscos, dados, segurança, privacidade, acessibilidade e impacto humano.
+- Confirmar que o objetivo, os parceiros, os dados e os resultados pretendidos são civis e pacíficos; excluir aplicações militares ou bélicas.
 
-**Critério de saída:** proposta de piloto delimitada e aprovada pelo responsável.
+**Critério de saída:** proposta de piloto delimitada, civil e pacífica, com riscos e critérios de aceitação descritos e aprovação humana.
 
 ## Fase 3 — Arquitetura e protótipo
 - Definir módulos, fronteiras, responsabilidades e contratos.
