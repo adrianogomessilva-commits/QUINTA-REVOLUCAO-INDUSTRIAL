@@ -110,6 +110,7 @@ A validação mais recente do GitHub Actions é o run 50648030769, no commit 6f5
 - NIST — Quantum Information Science: https://www.nist.gov/quantum-information-science
 - NIST — Quantum Science: https://www.nist.gov/quantum-science
 - NIST — Atomic Spectra Database: https://www.nist.gov/pml/atomic-spectra-database
+- NIST — Atomic Spectroscopy Compendium, seção 19 (série de Lyman e nota sobre comprimento de onda no vácuo): https://www.nist.gov/pml/atomic-spectroscopy-compendium-basic-ideas-notation-data-and-formulas/atomic-spectroscopy-atomic
 - NIST — Atomic Scale Characterization and Manipulation Laboratory: https://www.nist.gov/pml/nanoscale-device-characterization-division/quantum-nanoelectronics-group/atomic-scale
 - NIST — Fundamental Physical Constants: https://physics.nist.gov/cuu/Constants/index.html
 - U.S. Department of Energy — Quantum Information Science: https://www.energy.gov/topics/quantum-information-science
