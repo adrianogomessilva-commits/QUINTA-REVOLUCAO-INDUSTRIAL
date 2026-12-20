@@ -73,6 +73,8 @@ Comando:
 node --test tests/two-qubit-simulator.test.mjs
 ```
 
+**Verificação da implementação v1.4:** GitHub Actions run 50644224867, commit 77135d78bd5331844f607870d5b5c032ce2d78d8, conclusão success; 33 testes totais da plataforma passaram. Cloudflare Pages deployment a968ca68-af81-4770-a1e9-6ec8f6e5b003 concluiu a etapa de deploy com success. Esses registros confirmam testes automatizados e publicação do software, não validam equipamento físico nem um resultado experimental.
+
 ## 7. Limites atuais
 
 O modelo é limitado a dois qubits puros e portas ideais. Não implementa:
