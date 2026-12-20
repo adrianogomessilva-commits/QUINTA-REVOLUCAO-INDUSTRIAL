@@ -61,11 +61,11 @@ O GitHub Actions run 50644224867 concluiu com sucesso no commit 77135d78bd533184
 - [x] Mostrar amplitudes, probabilidades e o efeito das portas H, X, Y, Z, S e T.
 - [x] Demonstrar interferência com sequências de portas e realizar medições simuladas.
 - [x] Cobrir operações principais com testes automatizados reproduzíveis.
-- [ ] Comparar os resultados com uma segunda implementação independente.
+- [x] Comparar as portas de um e dois qubits com uma referência matricial independente: matrizes 2×2, produtos de Kronecker e matrizes 4×4 de CNOT nas duas direções. GitHub Actions run 50646000305: 37 testes passaram.
 - [x] Acrescentar visualização da esfera de Bloch e explicar a fase global e as coordenadas do estado puro.
 - [x] Desenvolver um simulador separado de dois qubits e preparar o estado de Bell Φ+ com Hadamard e CNOT.
 - [x] Testar CNOT nas duas direções, medição conjunta, projeção de estado e frequências de amostras.
-- [ ] Comparar as implementações com uma segunda biblioteca independente e estudar estados mistos.
+- [ ] Comparar os simuladores com uma biblioteca quântica independente e estudar estados mistos. Esta etapa é distinta da referência matricial já validada.
 
 **Critério de avanço:** comparação independente documentada, visualização testada e limites matemáticos explicados.
 
