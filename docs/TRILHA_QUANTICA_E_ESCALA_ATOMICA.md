@@ -63,7 +63,9 @@ O GitHub Actions confirmou com sucesso a sintaxe, os testes matemáticos, os tes
 - [x] Cobrir operações principais com testes automatizados reproduzíveis.
 - [ ] Comparar os resultados com uma segunda implementação independente.
 - [x] Acrescentar visualização da esfera de Bloch e explicar a fase global e as coordenadas do estado puro.
-- [ ] Comparar a implementação com uma segunda biblioteca independente.
+- [x] Desenvolver um simulador separado de dois qubits e preparar o estado de Bell Φ+ com Hadamard e CNOT.
+- [x] Testar CNOT nas duas direções, medição conjunta, projeção de estado e frequências de amostras.
+- [ ] Comparar as implementações com uma segunda biblioteca independente e estudar estados mistos.
 
 **Critério de avanço:** comparação independente documentada, visualização testada e limites matemáticos explicados.
 
