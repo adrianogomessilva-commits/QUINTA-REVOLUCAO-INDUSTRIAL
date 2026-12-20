@@ -14,7 +14,7 @@ A Quinta Revolução Industrial é a iniciativa guarda-chuva. Os projetos existe
 | GENIALIDADE-CORE0 | Nenhum papel atribuído neste momento. | Descrição insuficiente; inconclusivo até inspeção e confirmação humana. |
 | ICEH | Possível estudo de consequências econômicas e humanas de mudanças tecnológicas. | Pesquisa independente; não é métrica oficial deste programa. |
 | Quinta Revolução — Linha/Curva da Infinidade | Pesquisa conceitual independente, relacionada apenas por decisão explícita e pergunta definida. | Não é sinônimo da Quinta Revolução Industrial e não valida este programa. |
-| Revolução Atômica e Quântica | Educação científica e materiais introdutórios. | Página educativa; não demonstra aplicação industrial. |
+| Revolução Atômica e Quântica | Educação científica, fundamentos de física quântica e escala atômica; possível formação e simulações educativas para o ecossistema. | Plataforma independente em PRATA-2026-007, versão 1.1; quatro calculadoras educativas. Não é laboratório, hardware quântico nem integração industrial. |
 | GENIALIDADE-PRATA | Catálogo, fichas, rastreabilidade, decisões e inventário. | Protótipo PWA/local; inventário manual, sem sincronização automática. |
 | Colher-de-prata | Referência documental histórica. | Arquivo histórico, não frente ativa. |
 
