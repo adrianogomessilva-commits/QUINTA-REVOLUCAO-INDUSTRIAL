@@ -46,7 +46,7 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md) — inclui os resultados dos 55 testes automatizados da versão educativa 1.4 e a comparação de dez linhas das séries de Lyman e Balmer com referências NIST, respeitando a diferença entre vácuo e ar padrão.
 - [Especificação didática do simulador de um qubit](docs/SIMULADOR_DIDATICO_DE_UM_QUBIT.md)
 - [Especificação didática do simulador de dois qubits e estado de Bell](docs/SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md)
-- [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)
+- [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)\n- [Plano diretor de escala e infraestrutura própria](docs/PLANO_DIRETOR_ESCALA_E_INFRAESTRUTURA.md)
 - [Arquitetura de IA coordenada, autodefesa e robótica](docs/ARQUITETURA_IA_COORDENADA_AUTODEFESA_E_ROBOTICA.md) — visão proposta para coordenadora, agentes especialistas, laboratório adversário isolado, evolução controlada e segurança física.
 
 ## Compromisso civil e pacífico
