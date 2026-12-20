@@ -3,7 +3,7 @@
 **Programa:** pesquisa, desenvolvimento e participação tecnológica  
 **Responsável pelo projeto:** Adriano Gomes da Silva  
 **Ecossistema:** GENIALIDADE / GENIALIDADESYSTEM  
-**Estado:** estrutura inicial publicada; primeiro problema/piloto ainda não definido. A trilha quântica vinculada ao projeto educativo já possui validação automatizada ampliada, sem alegação de experimento físico.
+**Estado:** estrutura inicial publicada; proposta documental de piloto 01 registrada para revisão humana. Nenhuma implementação ou validação industrial foi declarada. A trilha quântica vinculada ao projeto educativo possui validação automatizada em seu escopo educativo, sem alegação de experimento físico.
 
 ## Visão
 
@@ -47,6 +47,7 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - [Especificação didática do simulador de um qubit](docs/SIMULADOR_DIDATICO_DE_UM_QUBIT.md)
 - [Especificação didática do simulador de dois qubits e estado de Bell](docs/SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md)
 - [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)
+- [Proposta de piloto 01 — Painel de Eficiência de Processos e Impacto Humano](docs/PROPOSTA_PILOTO_01_EFICIENCIA_PROCESSOS.md) — demonstrador com dados sintéticos, critérios de aceitação e limites; aguardando revisão humana.
 
 ## Compromisso civil e pacífico
 
@@ -62,8 +63,9 @@ O GENIALIDADE-PRATA mantém o catálogo, as fichas, o inventário e o acompanham
 - [x] Documentos-semente publicados.
 - [ ] Atualizar o catálogo do GENIALIDADE-PRATA com o endereço real.
 - [ ] Revisar visibilidade, acessos e política de publicação.
-- [ ] Escolher e aprovar o primeiro problema/piloto.
-- [ ] Definir requisitos, riscos, dados e critérios de aceitação antes de desenvolver.
+- [x] Registrar uma proposta inicial de piloto, sem aprová-la nem declará-la implementada.
+- [ ] Revisar, ajustar, aprovar ou rejeitar a proposta de piloto 01.
+- [ ] Definir requisitos finais, riscos, dados e critérios de aceitação antes de desenvolver.
 
 ## Autoria e apoio
 
