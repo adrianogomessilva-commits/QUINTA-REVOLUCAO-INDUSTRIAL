@@ -101,13 +101,13 @@ O protótipo é limitado a um qubit puro e portas ideais. Não implementa:
 - controle de hardware, calibração ou aquisição de dados experimentais;
 - garantia criptográfica da fonte aleatória.
 
-Não chamar esta ferramenta de computador quântico físico, simulador de laboratório ou demonstração experimental.
+Não chamar esta ferramenta de computador quântico físico, simulador de laboratório ou demonstração experimental. Seu uso é exclusivamente educativo e civil, sem finalidade militar ou bélica.
 
 ## 9. Próximos passos técnicos
 
 1. Comparar a implementação com uma segunda implementação independente e casos de referência.
 2. Comparar a esfera de Bloch com uma implementação de referência e testar casos adicionais.
-3. Desenvolver, separadamente, um modelo de dois qubits e testar estados separáveis e emaranhados.
+3. O modelo didático de dois qubits já está documentado separadamente em [Simulador de dois qubits e estado de Bell](SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md); continuar a revisão independente de suas operações e medições.
 4. Só então avaliar simulação de ruído e comparação com hardware ou plataformas de pesquisa disponíveis.
 5. Documentar custo computacional e limites antes de expandir o número de qubits.
 
