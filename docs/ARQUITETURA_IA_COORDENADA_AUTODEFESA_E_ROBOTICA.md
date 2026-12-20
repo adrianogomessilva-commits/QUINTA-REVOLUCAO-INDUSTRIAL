@@ -336,3 +336,54 @@ Foi preparada uma demonstração navegável da arquitetura no repositório insti
 O demonstrador é uma interface estática com JavaScript executado no navegador. Seus eventos e indicadores são fictícios; ele não executa modelos de IA, não realiza testes cibernéticos reais, não se conecta a redes externas e não controla máquinas ou robôs. A prévia do Cloudflare Pages é destinada à revisão, sem alterar a publicação de produção.
 
 Essa separação preserva a ambição de longo prazo e, ao mesmo tempo, permite mostrar progresso concreto sem declarar como existente aquilo que ainda está em projeto.
+
+
+## 15. Visão de escala e infraestrutura de longo prazo
+
+A ambição do programa GENIALIDADE é de um ecossistema tecnológico de grande escala, que não se confunde com o site institucional nem com o demonstrador atualmente publicado. A visão de longo prazo pode incluir infraestrutura própria distribuída, centros de computação, capacidade de pesquisa quântica, robótica, unidades automatizadas, instalações científicas e produtivas e uma rede de serviços coordenados.
+
+### 15.1 Domínios de capacidade desejados
+
+| Domínio | Visão de longo prazo | Fundamentos e condições |
+|---|---|---|
+| Infraestrutura computacional | Centros de dados, servidores, armazenamento, redes e capacidade de processamento sob governança própria. | Projeto elétrico e térmico, conectividade, segurança física e lógica, redundância, operação, manutenção, custo total e recuperação. |
+| Computação avançada | Clusters de alto desempenho, aceleradores especializados e pesquisa para eventual capacidade quântica própria. | Pesquisa científica, seleção de arquitetura, equipe especializada, refrigeração e controle ambiental quando aplicável, validação independente e viabilidade econômica. |
+| Inteligência artificial | Coordenadora GENIALIDADE, agentes especialistas, modelos próprios ou adaptados e bases de conhecimento governadas. | Dados com proveniência, direitos de uso, avaliação de modelos, isolamento de agentes, observabilidade e políticas verificáveis. |
+| Segurança digital | Centro integrado de defesa e resiliência, com avaliação adversária recorrente em laboratório autorizado. | Segmentação, identidade, privilégio mínimo, monitoramento, contenção, resposta a incidentes, recuperação e exercício contínuo. |
+| Robótica | Pesquisa, prototipagem e eventual operação de frotas robóticas para tarefas produtivas, logísticas, científicas e de inspeção. | Simulação, análise de perigos, segurança funcional, intertravamentos e parada de emergência independentes dos modelos de IA. |
+| Instalações de pesquisa | Laboratórios de software, IA, robótica, computação quântica, materiais e estudos em escala microscópica. | Instrumentação, instalações adequadas, calibração, biossegurança ou outras disciplinas quando aplicáveis, protocolos, equipe e reprodutibilidade. |
+| Unidades automatizadas | Oficinas, células de produção, instalações-piloto e, se comprovada viabilidade, unidades altamente automatizadas. | Engenharia de processos, avaliação de impacto, participação dos trabalhadores, manutenção, segurança física e autorização regulatória. |
+| Rede integrada | Conexão de centros computacionais, laboratórios e instalações em diferentes locais. | Governança distribuída, redes privadas, identidade por domínio, tolerância a falhas, continuidade local e coordenação com limites explícitos. |
+| Sustentabilidade e impacto social | Eficiência de energia e materiais, proteção humana, acessibilidade e avaliação dos efeitos sociais. | Indicadores transparentes, dados confiáveis, avaliação independente e prestação de contas. |
+
+### 15.2 Arquitetura física e digital em escala
+
+A evolução poderá ser organizada em seis planos interdependentes:
+
+1. **Campus computacional:** energia, refrigeração, conectividade, servidores, armazenamento, redes, segurança física, continuidade e recuperação.
+2. **Plano de computação avançada:** HPC, aceleradores e pesquisa quântica, sem presumir que um computador quântico próprio seja tecnicamente ou economicamente imediato.
+3. **Plano de inteligência:** modelos, agentes, orquestração, bases de conhecimento, avaliação e governança.
+4. **Plano de segurança:** proteção digital e física, gestão de identidade, resposta a incidentes e laboratório adversário isolado.
+5. **Plano de automação física:** robôs, sensores, sistemas de transporte, células automatizadas e unidades produtivas, sempre com controles de segurança independentes da IA.
+6. **Plano de rede de unidades:** instalações coordenadas, operação local, gestão distribuída e padrões comuns de interoperabilidade.
+
+### 15.3 Crescimento por capacidade comprovada
+
+A escala não será reduzida ao tamanho de um protótipo. O protótipo é apenas uma forma de testar e comunicar partes da visão. A expansão deverá ocorrer por módulos, conforme disponibilidade de recursos, evidência técnica, capacidade operacional, equipe, energia, segurança, manutenção e viabilidade financeira.
+
+A ordem não precisa ser uma linha única: pesquisa quântica, software, segurança e robótica podem avançar em trilhas paralelas, desde que cada trilha tenha limites, critérios e revisão próprios.
+
+### 15.4 O que não deve ser confundido
+
+- Um pôster ou mapa é **representação**.
+- Um documento de arquitetura é **especificação**.
+- Um simulador ou software executável é **protótipo**.
+- Um resultado repetido e documentado é **teste validado**.
+- Uma instalação delimitada e autorizada é **piloto**.
+- Um centro computacional, laboratório ou unidade produtiva operando com equipe, manutenção e governança é **infraestrutura operacional**.
+
+Não declarar servidores, computadores quânticos, robôs, laboratórios ou unidades próprias como existentes antes que sua aquisição, construção, comissionamento e operação tenham evidências verificáveis.
+
+### 15.5 Finalidade e compromisso
+
+A visão de escala permanece civil, pacífica, científica, produtiva e educativa. Segurança, proteção da vida, dignidade humana, privacidade, sustentabilidade e supervisão responsável devem acompanhar o crescimento desde o desenho inicial até a operação.
