@@ -275,3 +275,34 @@ Essas referências são insumos de projeto, não certificação, conformidade au
 - Quais requisitos setoriais e normas de segurança física se aplicam aos futuros protótipos robóticos?
 
 **Estado final deste documento:** visão arquitetural proposta para revisão. Nenhum agente, defesa autônoma, ataque de laboratório, robô ou sistema de produção foi implementado por este registro.
+
+
+## 15. GENIALIDADESYSTEM como representação institucional da visão
+
+A página GENIALIDADESYSTEM atualmente publicada em https://genialidade-system.pages.dev/system/ deve ser entendida como **uma apresentação institucional e simbólica** da direção tecnológica da GENIALIDADE. A arte, as áreas visuais, os eixos e a linguagem de futuro ajudam a comunicar a visão e a organizar os temas; não representam, por si sós, máquinas, agentes de IA, infraestrutura, centros de dados, robôs, operações autônomas ou serviços já construídos.
+
+O site é uma camada de apresentação do ecossistema. O repositório atualmente identificado contém páginas estáticas HTML/CSS/JavaScript, uma calculadora estatística executada no navegador e recursos de apresentação. Isso é útil como demonstração e ponto de comunicação, mas não equivale à plataforma operacional descrita neste documento.
+
+A visão de longo prazo é muito maior que o site. Ela poderá envolver, por etapas e conforme houver capacidade técnica e recursos:
+
+- infraestrutura computacional e de armazenamento sob governança própria;
+- ambientes separados para desenvolvimento, laboratório, homologação e operação;
+- identidade e permissões de agentes, serviços e pessoas;
+- base de conhecimento própria, com origem, classificação, acesso e ciclo de vida dos dados;
+- inteligência coordenadora e agentes especialistas cooperando por interfaces verificáveis;
+- defesa cibernética, observabilidade, recuperação e laboratório adversário isolado;
+- simulação, integração robótica e, somente depois de validação de segurança, possíveis unidades físicas;
+- formação de equipes, procedimentos de operação, manutenção e auditoria.
+
+Esses itens representam uma **direção arquitetural**, não uma declaração de que instalações, equipamentos, modelos próprios ou capacidades operacionais já existam. A apresentação institucional pode evoluir para mostrar a arquitetura em módulos e seus diferentes estágios, sempre distinguindo claramente:
+
+1. **Representação:** imagem, conceito, mapa ou demonstração visual.
+2. **Especificação:** requisitos, contratos, riscos e critérios documentados.
+3. **Protótipo:** componente realmente construído e executável em ambiente descrito.
+4. **Teste:** resultado reproduzível, com limites e evidências.
+5. **Piloto:** uso delimitado, autorizado, monitorado e com plano de resposta.
+6. **Operação:** serviço real com responsáveis, manutenção, segurança, continuidade e auditoria.
+
+O site não deve sugerir que um estágio posterior já foi atingido só porque sua representação visual aparece na página. A comunicação institucional deve preservar a ambição da visão sem exagerar o que já foi construído.
+
+**Interpretação correta:** a GENIALIDADESYSTEM é a vitrine e uma frente de desenvolvimento da iniciativa; não é a totalidade da infraestrutura futura. A Quinta Revolução Industrial GENIALIDADE é o programa mais amplo que pretende orientar essa construção gradual.
