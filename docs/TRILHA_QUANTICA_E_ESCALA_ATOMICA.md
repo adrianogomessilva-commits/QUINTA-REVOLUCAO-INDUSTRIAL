@@ -32,7 +32,7 @@ O projeto educativo continua independente e preserva seu próprio repositório, 
 
 ## 3. O que já existe
 
-A plataforma educativa PRATA-2026-007 possui versão 1.3 com:
+A plataforma educativa PRATA-2026-007 possui versão 1.4 com:
 - fundamentos introdutórios de matéria e física quântica;
 - relações de energia do fóton e de de Broglie;
 - princípio da incerteza e equação de Schrödinger;
@@ -41,7 +41,8 @@ A plataforma educativa PRATA-2026-007 possui versão 1.3 com:
 - simulador de um qubit puro com portas ideais H, X, Y, Z, S e T;
 - experimentos guiados H→H, H→Z→H e H→T→H, medição individual e simulação de 1.000 amostras;
 - esfera de Bloch com coordenadas dinâmicas e testes de orientação do vetor;
-- módulos matemáticos separados e testes automatizados das fórmulas, do simulador e da representação geométrica.
+- simulador de dois qubits com portas locais, CNOT nas duas direções, preparação do estado de Bell Φ+, medição conjunta e frequências de amostras;
+- módulos matemáticos separados e testes automatizados das fórmulas, do simulador de um qubit, da esfera de Bloch e do simulador de dois qubits.
 
 O GitHub Actions confirmou com sucesso a sintaxe, os testes matemáticos, os testes de normalização, portas, interferência, medições e a validação estrutural.
 
