@@ -36,6 +36,7 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - Nenhuma integração é declarada sem interface, evidência e teste.
 - Cada repositório conserva seu propósito e histórico.
 - Decisões relevantes permanecem sob controle humano.
+- Todo o programa tem finalidade exclusivamente civil, científica, educativa e pacífica; não desenvolve nem apoia aplicações militares.
 - Limitações e resultados negativos também são documentados.
 
 ## Estrutura
@@ -46,6 +47,11 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md)
 - [Especificação didática do simulador de um qubit](docs/SIMULADOR_DIDATICO_DE_UM_QUBIT.md)
 - [Especificação didática do simulador de dois qubits e estado de Bell](docs/SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md)
+- [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md)
+
+## Compromisso civil e pacífico
+
+A Quinta Revolução Industrial GENIALIDADE e os projetos relacionados de física quântica e escala atômica destinam-se a conhecimento, educação, pesquisa responsável e aplicações civis pacíficas. Não serão desenvolvidos, adaptados, integrados ou validados para fins militares ou bélicos. A regra completa está em [Política de uso civil e pacífico](docs/POLITICA_DE_USO_CIVIL_E_PACIFICO.md).
 
 ## Relação com GENIALIDADE-PRATA
 
