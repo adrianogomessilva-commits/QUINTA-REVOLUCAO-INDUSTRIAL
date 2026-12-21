@@ -43,6 +43,7 @@ A GENIALIDADESYSTEM participa como frente tecnológica da iniciativa. Sua contri
 - [Governança](docs/GOVERNANCA.md)
 - [Mapa de integração](docs/MAPA_DE_INTEGRACAO.md)
 - [Roteiro](docs/ROADMAP.md)
+- [Critérios de evidência e prontidão](docs/CRITERIOS_DE_EVIDENCIA_E_PRONTIDAO.md) — portões verificáveis para distinguir proposta, implementação, testes, validação parcial e operação.
 - [Trilha de pesquisa quântica e escala atômica](docs/TRILHA_QUANTICA_E_ESCALA_ATOMICA.md) — inclui os resultados dos 55 testes automatizados da versão educativa 1.4 e a comparação de dez linhas das séries de Lyman e Balmer com referências NIST, respeitando a diferença entre vácuo e ar padrão.
 - [Especificação didática do simulador de um qubit](docs/SIMULADOR_DIDATICO_DE_UM_QUBIT.md)
 - [Especificação didática do simulador de dois qubits e estado de Bell](docs/SIMULADOR_DIDATICO_DE_DOIS_QUBITS.md)
